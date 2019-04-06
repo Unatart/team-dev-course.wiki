@@ -1,1 +1,2 @@
-Welcome to the team-dev-course wiki!
+# Econ App
+Курс по командной разработке в МГТУ. им. Н.Э.Баумана
