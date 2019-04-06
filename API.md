@@ -65,7 +65,7 @@
 
     Метод: DELETE
 
-#### 11. Получить информацию о пользователе: http://localhost:5000/api/users/<string:username>
+#### 11. Получить информацию о пользователе: http://localhost:5000/api/users/<<string:username>>
 
     Параметры : json : name, email, spendings[{description, money, category, date}], arrivals[{description, money, date}]
     
