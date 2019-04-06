@@ -16,7 +16,7 @@
 - Инструмент для разработки : PyCharm, WebStorm
 - БагТрекер : GitHub
 
-### [Примерный вид приложения](https://github.com/Unatart/team-dev-course/wiki/App-Render)
+### [Макеты страниц](https://github.com/Unatart/team-dev-course/wiki/App-Render)
 
 ### [API](https://github.com/Unatart/team-dev-course/wiki/API)
 
